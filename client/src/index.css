@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --font-primary: "Poppins", "sans-serif";
+}
+
+:root {
+  --dark-bg-surface: #121212;
+  --dark-bg-card: #282828;
+  --dark-card-shadow: #575757;
+  --dark-primary: #4F8CFF;
+  --dark-card-border: #3f3f3f;
+}
+
+@theme {
+  --font-family: var(--font-primary);
+  --breakpoint-3xl: 1920px;
+  --color-primary: #1368EC;
+  --color-dark-primary: var(--dark-primary);
+  --color-dark-border: var(--dark-card-border);
+  --color-dark-card: var(--dark-bg-card);
+  --shadow-dark-shadow: var(--dark-card-shadow);
+  --color-dark-surface: var(--dark-bg-surface);
+}
+
+
+
+body {
+  font-family: var(--font-primary);
+}
